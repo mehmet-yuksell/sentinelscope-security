@@ -5,9 +5,9 @@
 [![CI](https://github.com/mehmet-yuksell/sentinelscope-security/actions/workflows/ci.yml/badge.svg)](https://github.com/mehmet-yuksell/sentinelscope-security/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/package-json/v/mehmet-yuksell/sentinelscope-security)](CHANGELOG.md)
-[![Live demo](https://img.shields.io/badge/demo-sentinelscope--nu.vercel.app-2dd4bf)](https://sentinelscope-nu.vercel.app)
+[![Live demo](https://img.shields.io/badge/demo-sentinelscope.mehmetyuksel.online-2dd4bf)](https://sentinelscope.mehmetyuksel.online)
 
-**Live demo:** [sentinelscope-nu.vercel.app](https://sentinelscope-nu.vercel.app)
+**Live demo:** [sentinelscope.mehmetyuksel.online](https://sentinelscope.mehmetyuksel.online)
 
 SentinelScope is a passive reconnaissance tool, not an attack tool: it
 fetches the target's front page once (following redirects, falling back from
@@ -240,7 +240,7 @@ result is reported as *Insufficient Data* with no score or grade.
 
 The exact rules behind each factor and finding are in
 `services/risk-engine/index.ts`, and summarized on the in-app
-[Methodology](https://sentinelscope-nu.vercel.app/methodology) page.
+[Methodology](https://sentinelscope.mehmetyuksel.online/methodology) page.
 
 ## Security
 

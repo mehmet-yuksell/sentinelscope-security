@@ -6,6 +6,12 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- The live demo moved to sentinelscope.mehmetyuksel.online; README, issue
+  templates and package homepage now point there (`*.vercel.app` is blocked
+  by some Turkish ISPs).
+
 ## [1.1.0] - 2026-10-26
 
 ### Added

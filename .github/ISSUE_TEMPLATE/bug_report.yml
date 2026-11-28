@@ -47,7 +47,7 @@ body:
     attributes:
       label: Where did this happen?
       options:
-        - Live demo (sentinelscope-nu.vercel.app)
+        - Live demo (sentinelscope.mehmetyuksel.online)
         - Local development (npm run dev)
         - Docker / Docker Compose
         - My own Vercel deployment
