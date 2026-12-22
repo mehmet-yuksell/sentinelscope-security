@@ -34,7 +34,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <body className="min-h-screen bg-base-950 font-sans antialiased">
         {children}
-        <footer className="no-print py-6 text-center text-[11px] text-base-600">© 2026 Mehmet Yüksel</footer>
+        <footer className="no-print py-6 text-center text-[11px] text-base-600">
+          © 2026{" "}
+          <a href="https://mehmetyuksel.online" className="text-slate-400 underline underline-offset-2 hover:text-slate-200">
+            Mehmet Yüksel
+          </a>
+        </footer>
       </body>
     </html>
   );
